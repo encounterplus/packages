@@ -1,0 +1,14 @@
+id: "sotdl"
+name: Shadow of the Demon Lord
+repository: https://github.com/BriocheMasquee/sotdl
+package: https://github.com/BriocheMasquee/sotdl/releases/latest/download/manifest.json
+website: https://schwalbentertainment.com
+authors:
+  - name: Brioche Masquée
+    url: https://github.com/BriocheMasquee
+media: 
+  - banner.jpg
+content: >
+  Shadow of the Demon Lord is a dark fantasy role-playing game of a world in agony, on the verge of the end times.
+  This unofficial system adds an interactive character sheet, entity views and combat tracking, in English and French.
+  It contains no game content: enter your own or import modules you own.
