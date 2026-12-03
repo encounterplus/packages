@@ -4,7 +4,7 @@
 ## Make
 
 ```
-npm run make
+npm run build
 ```
 
 ### Deploy

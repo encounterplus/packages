@@ -2,7 +2,7 @@ id: "daggerheart-srd"
 name: Daggerheart SRD v2.0
 repository: https://github.com/encounterplus/daggerheart-srd
 package: https://github.com/encounterplus/daggerheart-srd/releases/latest/download/manifest.json
-website: https://github.com/encounterplus/daggerheart-srd"
+website: https://github.com/encounterplus/daggerheart-srd
 authors:
   - name: Encounter+ Dev Team
 media: 
