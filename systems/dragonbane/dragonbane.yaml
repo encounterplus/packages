@@ -1,0 +1,15 @@
+id: "dragonbane"
+name: Dragonbane
+repository: https://github.com/encounterplus/dragonbane
+package: https://github.com/encounterplus/dragonbane/releases/latest/download/manifest.json
+website: https://freeleaguepublishing.com/games/dragonbane/
+authors:
+  - name: MightyMushka
+  - name: Encounter+ Dev Team
+media:
+  - banner.jpg
+content: >
+  Dragonbane is a fantasy role-playing game of perilous adventures, fearsome monsters and plenty of mayhem.
+  This unofficial system adds an interactive hero sheet and entity types for heroes, NPCs, monsters, kin, professions, abilities, skills, spells and items.
+  It contains no game content: enter your own or import modules you own.
+  It isn't affiliated with, sponsored or endorsed by Fria Ligan AB.
