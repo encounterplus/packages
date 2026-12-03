@@ -1,18 +1,22 @@
 {
   "name": "encounterplus-packages",
   "version": "1.0.0",
-  "description": "",
+  "description": "Central package repository for Encounter+",
+  "private": true,
   "type": "module",
   "main": "index.js",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "node index.js",
-    "deploy": "gh-pages -d dist"
+    "check": "node index.js --strict",
+    "test": "node --test",
+    "serve": "python3 -m http.server 8080 --directory dist"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "gh-pages": "^5.0.0",
-    "js-yaml": "^4.1.0",
-    "node-fetch": "^3.2.10"
+    "js-yaml": "^4.3.2"
   }
 }
